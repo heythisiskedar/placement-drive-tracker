@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: placement-tracker
+  profiles:
+    active: dev
+
+placement:
+  max-active-applications: 3
