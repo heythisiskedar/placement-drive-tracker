@@ -21,9 +21,9 @@ REST API for managing campus placement drives, student eligibility checks, appli
 - MySQL 8 running on `localhost:3306`
 
 ### Start with `dev` Profile
-```bash
+```
 ./mvnw spring-boot:run
-
+```
 *(Windows: `mvnw.cmd spring-boot:run`)*
 
 - **Database:** `placement_tracker_dev` (auto-created if missing).
