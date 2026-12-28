@@ -1,8 +1,8 @@
 package in.kedar.placementtracker.exception;
 
-public class EligibilityException extends Exception {
+public class EligibilityException extends RuntimeException {
 
-    EligibilityException(String message) {
+    public EligibilityException(String message) {
         super(message);
     }
 }

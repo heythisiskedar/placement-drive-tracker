@@ -1,8 +1,8 @@
 package in.kedar.placementtracker.exception;
 
-public class BusinessRuleException extends Exception {
+public class BusinessRuleException extends RuntimeException {
 
-    BusinessRuleException(String message) {
+    public BusinessRuleException(String message) {
         super(message);
     }
 }

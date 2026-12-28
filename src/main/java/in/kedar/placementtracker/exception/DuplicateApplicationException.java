@@ -1,8 +1,8 @@
 package in.kedar.placementtracker.exception;
 
-public class DuplicateApplicationException extends Exception {
+public class DuplicateApplicationException extends RuntimeException {
 
-    DuplicateApplicationException(String message) {
+    public DuplicateApplicationException(String message) {
         super(message);
     }
 }

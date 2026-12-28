@@ -1,5 +1,8 @@
 package in.kedar.placementtracker.entity;
 
 public enum ApplicationStatus {
-    APPLIED, SHORTLISTED, REJECTED
+    APPLIED,
+    SHORTLISTED,
+    REJECTED,
+    SELECTED
 }
